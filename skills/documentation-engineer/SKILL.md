@@ -26,8 +26,8 @@ Do not include real secrets, private identifiers, unverified claims, unsafe copy
 ## Efficient tools and agents
 Search existing docs before drafting. Reuse verified facts and templates. Delegate source verification only when independent and cite the result; one owner edits the final document.
 
-## Endpoint-Posture considerations
-Document the actual Java/Spring, Next.js/TypeScript, PostgreSQL/Flyway, Windows collector/worker and Terraform implementations as found. Explain collection → ingestion → identity/validation → posture → API/UI/audit paths only where code supports them. State that explicit ISE actions remain operator-authorized. Describe Windows/AWS/live acceptance prerequisites honestly.
+## Project adaptation
+Read the target project's profile and verify all stack, command, deployment, and domain-specific details against the current checkout. Keep project-specific instructions out of reusable skills. Explain only behavior supported by code or authoritative sources.
 
 ## Deliverable
 Audience/purpose; prerequisites; steps or architecture; examples/diagrams; expected results; errors/recovery; security/limitations; sources; verification record.
