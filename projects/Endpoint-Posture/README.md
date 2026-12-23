@@ -1,6 +1,6 @@
 # Endpoint-Posture engineering guide
 
-This shared guide documents the project from the prior environment audit and project documentation reviewed then. Verify each detail against the exact checkout before relying on it; this guide does not claim current live acceptance.
+This guide is a working summary of the project's documented architecture and operating constraints. Verify each detail against the exact checkout before relying on it; it does not claim current live acceptance.
 
 ## System shape
 Documented stack: Java 21 and Spring Boot 3.5/Maven backend; PostgreSQL 16 and Flyway; Spring Security/JWT; Next.js 16, React 19, TypeScript, Tailwind and Vitest; PowerShell Windows collectors; a Java worker runtime with a durable SQLite outbox; Docker Compose for local services; Terraform for AWS. The Windows worker is a separate deployment concern, not an ECS Fargate workload.
