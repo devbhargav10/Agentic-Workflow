@@ -1,16 +1,39 @@
-# Shared engineering instructions
+# Agent operating rules
 
-Apply these rules to engineering work unless a repository instruction is stricter or the user explicitly directs otherwise.
+These instructions govern work performed with this repository. Follow stricter project instructions when they apply.
 
-- Inspect the requested scope and current state before editing. Preserve user changes and avoid unrelated repositories.
-- Prefer small, coherent, maintainable changes. Follow the project’s established language, architecture, conventions, and dependency versions.
-- Treat security as part of design: separate authentication from authorization, validate inputs at trust boundaries, minimize secret access, and avoid sensitive logs.
-- Handle failures explicitly. Return actionable errors without leaking credentials or internal data. Use structured, proportionate logging.
-- Add tests for meaningful behavior and failure cases. Run the narrowest relevant checks, then broader checks when the risk justifies cost. Report commands and actual results; never infer success.
-- Keep docs aligned with implementation and distinguish implemented, tested, integrated, and externally accepted states.
-- Inspect diffs before staging or committing. Never reset/clean user work, rewrite history, change remotes, or push/merge/publish without explicit authorization.
-- Use one agent by default. Delegate only separable work with clear file ownership; avoid duplicate inspection and expensive loops.
-- Minimize token use: reuse verified context, batch read-only inspection, and report evidence concisely.
-- Ask before irreversible actions, credential/auth/config changes, live infrastructure changes, or any operation requiring elevated access.
+## Before work
+- Restate the requested outcome and identify acceptance criteria, scope, and constraints.
+- Read the relevant project instructions and inspect branch, status, staged/unstaged changes, and the target files.
+- Establish behavior from source, tests, and configuration; treat documentation and plans as claims to verify.
+- Identify affected interfaces, dependencies, trust boundaries, and compatibility requirements.
 
-See `instructions/` for standards and `workflow/` for the lifecycle. For Endpoint-Posture, also read `projects/Endpoint-Posture/AGENTS.md`.
+## During work
+- Prefer the smallest coherent change that solves the requested problem.
+- Follow existing architecture, naming, supported runtime versions, and repository conventions.
+- Keep reusable guidance separate from project-specific context.
+- Validate inputs at trust boundaries; separate authentication from authorization.
+- Handle errors explicitly and avoid exposing credentials, personal data, or internal details.
+- Add meaningful tests for changed behavior and important failure cases.
+- Update the authoritative documentation when behavior, interfaces, setup, or operations change.
+- Delegate only genuinely independent tasks with explicit, non-overlapping ownership. Use one primary agent by default.
+
+## Git and safety
+- Preserve all existing staged, unstaged, and untracked user work.
+- Never run `git reset --hard` or `git clean`; never rewrite history, force-push, or change remotes.
+- Inspect the complete diff for scope, generated files, and secrets before delivery.
+- Do not commit, push, merge, publish, modify protected branches, or change live infrastructure unless explicitly authorized.
+- Ask before irreversible actions, credential/auth/config changes, elevated access, or production-impacting operations.
+
+## Evidence and reporting
+- Run the narrowest relevant checks first; broaden them according to risk.
+- Report exact commands and observed results. Do not infer success from configuration or package version output.
+- Distinguish implemented, locally tested, CI-validated, integration-tested, and live/deployment-accepted states.
+- State blockers and unverified assumptions clearly.
+
+## Reference material
+- [Engineering standards](instructions/)
+- [Development process](workflow/development-process.md)
+- [Quality gates](workflow/quality-gates.md)
+- [Skill catalogue](skills/README.md)
+- [Project-specific guidance](projects/)
