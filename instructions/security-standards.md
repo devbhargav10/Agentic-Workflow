@@ -7,5 +7,5 @@
 - Minimize data collection and retention. Protect evidence and credentials at rest/in transit and record access where required.
 - Review dependency provenance, versions, advisories, and transitive exposure before adding/upgrading packages.
 - Restrict network ingress/egress and IAM permissions to demonstrated need. Review defaults, TLS, backups, and recovery paths.
-- Security checks must not silently change production policy. Collection/analysis and enforcement remain separate operator-authorized actions in Endpoint-Posture.
+- Security checks must not silently change production policy. Keep observation, analysis, and enforcement separate; any policy-changing or remediation action must be explicitly authorized, scoped, and audited.
 - Report findings with evidence, impact, likelihood, and practical mitigation. Do not claim a scan or live acceptance that was not performed.
