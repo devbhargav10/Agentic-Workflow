@@ -30,8 +30,8 @@ Inputs: user goals and constraints, acceptance criteria, existing code/config/do
 ## Tool and delegation efficiency
 Search relevant files first, batch independent reads, and keep a short decision ledger. Use Lavish AXI only when a visual/interactive artifact materially helps and its runtime is compatible. Delegate only independent component reviews with disjoint scope; one lead owns final architecture.
 
-## Endpoint-Posture considerations
-The documented system spans a Next.js/TypeScript UI, Java/Spring API, PostgreSQL/Flyway, Windows collectors/worker, and AWS Terraform. Verify actual boundaries and state from the chosen checkout. Cisco ISE supplies discovery and explicit actions; never introduce automatic network enforcement. Windows worker identity, credential lifecycle, durable outbox/acknowledgement, API authorization, and separate worker deployment are design-critical. Do not claim live ISE/Windows/AWS acceptance without evidence.
+## Project adaptation
+Load the relevant project profile before making design claims. Verify actual stack, deployment topology, interfaces, and operational constraints from the target checkout. Consider identity, authorization, data lifecycle, concurrency, retries/idempotency, observability, capacity, and recovery where applicable. Do not carry assumptions from one project into another.
 
 ## Deliverable template
 Context and goals; constraints/assumptions; current-state evidence; proposed HLD; contracts/LLD; Mermaid; decisions and alternatives; security/failure/performance risks; migration/deployment/rollback; test and acceptance plan; unresolved questions.
