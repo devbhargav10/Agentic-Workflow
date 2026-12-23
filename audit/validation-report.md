@@ -122,3 +122,15 @@ Baseline and final state: branch `review/foundation-local-snapshot`, HEAD `2c68e
 ## Rollback evidence
 
 Backups are stored in `audit/task-backup-20261223-164659/`. To revert the wrappers, copy `codex-AGENTS.md` back to `C:\Users\devbh\.codex\AGENTS.md` and `gemini-AGENTS.md` back to `C:\Users\devbh\.gemini\AGENTS.md`. To revert any one junction, remove only the matching named junction after verifying it is still a junction targeting the new workspace, then recreate that junction targeting the old recorded target in the corresponding `skills-<name>.link.txt`. The old target workspace is absent, so this rollback intentionally restores the prior broken state. Do not run recursive deletion against either shared workspace.
+
+## Phase D: tool installation validation (2026-12-23)
+
+| Tool | Installed | Integrated | Tested | Result |
+|---|---|---|---|---|
+| Firstmate | No | No | No | **Blocked**: upstream Windows setup requires Git Bash and Herdr; neither was available. WSL enumeration returned access denied. No clone was made. |
+| Lavish AXI | Existing global `0.1.103` | No | Version only | **Incomplete**: version fast path passed, but runtime is Node `20.18.0` and package requires `>=22`. CLI behavior was not tested. Codex hook setup was not run because it edits Codex configuration. |
+| Quota AXI | No | No | No | **Blocked**: Node `>=22.19` required and portable Node download was denied by socket permissions. No credential-bearing or quota query ran. |
+
+Official Node.js v22.24.0 Windows x64 distribution and checksum manifest were selected from the official release directory. Download attempt failed before writing either file: PowerShell reported socket access forbidden. Consequently archive integrity could not be verified and no isolated runtime was extracted. The existing Node `20.18.0` remained unchanged. No Codex config, auth, PATH, environment, global skill directory, or existing skill was modified.
+
+Discovery and functionality were not verified for any of the three: Firstmate was not cloned/launched; Lavish CLI was only version-probed; Quota AXI was not installed. Existing skill names were checked and there are no `lavish` or `quota-axi` collisions. No tests or quota/account reads were run. The workspace was clean before report updates; only this report and `installation-report.md` were changed by this task.
