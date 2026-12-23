@@ -70,7 +70,7 @@ The process is intentionally **human-supervised**. Agents can inspect, plan, imp
 └── projects/                 # Optional project-specific context and constraints
 ```
 
-## Customize it
+## Validate the repository\n\nRun the standard-library validation script locally:\n\n```powershell\npython scripts/validate_repo.py\n```\n\nThe same check runs in GitHub Actions for pull requests and pushes to `main`. It validates local Markdown links, fenced code blocks, and Agent Skill frontmatter; it is a structural check, not a substitute for application tests or a full Markdown style linter.\n\n## Customize it
 
 Keep reusable engineering behavior in `skills/`, `instructions/`, and `workflow/`. Keep stack-specific conventions, architecture, commands, and domain rules in a project profile under `projects/<project-name>/`. Load a project profile only when working in that project.
 
