@@ -1,2 +1,0 @@
-C:\Users\devbh\.gemini\config\skills\release-validation
-C:\Users\devbh\DevBhargav-Agent-Engineering\skills\release-validation
