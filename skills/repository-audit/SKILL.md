@@ -30,8 +30,8 @@ Inputs: repository path, audit question, allowed scope, baseline/branch, constra
 ## Efficient tool use
 Use `rg --files`/targeted search and bounded reads. Batch independent read-only checks; avoid dumping generated/vendor trees. Reuse prior evidence only if the revision is unchanged. Delegate only distinct subsystems with explicit file ownership; consolidate and verify findings centrally.
 
-## Endpoint-Posture focus
-Trace collector output to ingestion, device identity, validation, posture/compliance decision, API, dashboard, and audit evidence. Review worker enrollment/authentication, job isolation, durable result delivery, and explicit ISE operator actions. Treat architecture docs as claims to verify, not proof of implementation.
+## Project adaptation
+Read the target project's own instructions and establish its actual stack, build/test system, architecture, and deployment model from the current checkout. Treat project documentation as a hypothesis to verify. Respect explicit exclusions and preserve all uncommitted work.
 
 ## Output
 Scope and baseline; architecture map; findings ordered by priority (evidence, impact, recommendation); tests/commands and actual outcomes; strengths; limitations; next steps.

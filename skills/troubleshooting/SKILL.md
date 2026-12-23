@@ -26,8 +26,8 @@ Never invent logs/results. Distinguish root cause from correlation. Preserve use
 ## Efficient tools and agents
 Start with exact command/error and targeted searches. Do not rerun an expensive failing pipeline without a change or diagnostic reason. Delegate only independent hypotheses that use separate environments/data; avoid parallel experiments that mutate the same state.
 
-## Endpoint-Posture considerations
-Windows CIM/WinRM/DCOM, Windows service identity and DPAPI CurrentUser context are environment-sensitive. A Linux/unit test cannot establish Windows service acceptance. Distinguish mocked ISE from live ISE, Terraform validation from AWS deployment, and local test delivery from real worker result acknowledgement.
+## Project adaptation
+Read the target project's instructions and establish the actual OS, runtime, dependencies, deployment model, and service boundaries before diagnosing. Distinguish local reproduction from live-system behavior and avoid assuming that another project's fix applies.
 
 ## Report
 Symptom; environment; evidence; hypotheses and discriminating tests; root cause/uncertainty; fix; exact verification results; residual risk and next action.

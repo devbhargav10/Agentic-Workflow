@@ -25,8 +25,8 @@ Do not access/use credentials or live systems without authorization. Never print
 ## Efficient tools and delegation
 Scope scans to changed/relevant files and manifests. Use approved scanners only when available; report tool/version/configuration and results. Delegate only disjoint layers (for example app auth versus IaC IAM) with a shared threat model; one lead reconciles.
 
-## Endpoint-Posture considerations
-Review worker enrollment/authentication, lease fencing, job scope, credential delivery and Windows identity/DPAPI, SQLite outbox and ack validation, evidence retention, JWT/API authorization, tenant/resource checks, ISE operator actions, and AWS task/IAM/Secrets Manager boundaries. Credentials must not appear in job specs, process arguments, logs, or result payloads. Collection is not authorization to enforce network policy.
+## Project adaptation
+Load the relevant project profile and map its real assets, actors, trust boundaries, identity providers, deployment environment, and data flows. Focus on the controls and abuse cases that apply to the target system; do not import assumptions from unrelated projects.
 
 ## Finding format
 Severity and evidence; affected asset/boundary; attack preconditions and impact; recommended mitigation; regression/acceptance check; residual uncertainty.

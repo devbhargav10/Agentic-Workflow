@@ -26,8 +26,8 @@ Do not reset, clean, rewrite, push, merge, publish, or bypass protections. Scan 
 ## Efficient tools and agents
 Use existing CI results if tied to the exact commit and still current. Run narrow checks before full pipelines. A second reviewer is useful for independent release/security review only when the scope justifies it; avoid redundant orchestration.
 
-## Endpoint-Posture considerations
-Check frontend/backend contract, DB migrations, worker service prerequisites and credential lifecycle, collection/enforcement boundary, feature flags, Terraform-to-app names/ports/secrets/IAM, and external ISE/Windows/AWS acceptance. Worker remains outside ECS. Terraform validation alone does not authorize or prove deployment.
+## Project adaptation
+Read the target project's release, build, deployment, and security instructions. Verify actual manifests, CI configuration, deployment topology, migrations, runtime settings, and operational acceptance criteria. Distinguish local checks from CI, integration, live-system, and deployment evidence.
 
 ## Final report
 Scope/commit; Git state; checks and outcomes; security and compatibility; migration/deployment/rollback; evidence level; blockers; approval needed; recommendation.

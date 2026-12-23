@@ -28,8 +28,8 @@ Inputs: base/head or diff, task/acceptance criteria, affected contracts, test ev
 ## Tool/delegation efficiency
 Read diff first, then only necessary context. Avoid repeated full scans. One reviewer is default; independent specialist review is justified only for materially distinct security or data layers with no overlap.
 
-## Endpoint-Posture focus
-Check API response compatibility and authorization scope; Flyway migration ordering; collector identity and untrusted evidence; worker lease fencing, durable outbox, ack validation, credential isolation; and separation between posture analysis and explicit ISE enforcement. Verify feature flags remain safe and deployment config matches code.
+## Project adaptation
+Read the target project's instructions, standards, architecture, and test conventions. Review the actual changed code and its callers rather than assuming a particular framework. Focus on the contracts and risk areas relevant to that project.
 
 ## Finding format
 `[severity] path:line — concise title`; include trigger, impact, and concrete remediation. Then list residual risks, checks actually run, and scope limitations.

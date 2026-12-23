@@ -26,8 +26,8 @@ Never weaken assertions to green a build. Do not invent results. Treat Docker/Te
 ## Efficient tools and agents
 Reuse test utilities and run targeted tests first. Do not repeatedly run full suites without relevant changes. Delegate independent layers only with separate files/environments and a single integration owner.
 
-## Endpoint-Posture considerations
-Use Maven for backend and worker runtime, Vitest/TypeScript/ESLint/build for frontend, and repository-established Terraform checks. Validate pagination ordering/metadata/filter resets, authorization, worker lease/outbox/ack behavior, migration compatibility, and collector data validation. DPAPI tests skipped off Windows are not Windows acceptance; mocked ISE is not live ISE; Terraform validate is not AWS deployment.
+## Project adaptation
+Read the target project's build scripts, test conventions, supported runtimes, and external dependencies. Identify platform-specific behavior and distinguish mocked services from real integrations. Do not claim OS, cloud, device, or deployment acceptance from a unit test.
 
 ## Output
 Risk-to-test matrix; files/tests changed; exact commands and observed results; failures and classifications; uncovered cases; acceptance evidence still required.
